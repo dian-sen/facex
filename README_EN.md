@@ -2,7 +2,7 @@
 
 > Extract factory watch faces out of Xiaomi wearable firmware as **install-ready `.bin` files**, byte for byte.
 
-[中文](README.md) · [Format notes](docs/format.md) · [FAQ](docs/faq.md) · [Changelog](CHANGELOG.md)
+[中文](README.md) · **[:globe_with_meridians: Live demo](https://dian-sen.github.io/facex/)** · [Format notes](docs/format.md) · [FAQ](docs/faq.md) · [Changelog](CHANGELOG.md)
 
 ![python](https://img.shields.io/badge/python-3.8%2B-3776ab) ![deps](https://img.shields.io/badge/dependencies-none-success) ![license](https://img.shields.io/badge/license-MIT-blue)
 
@@ -47,6 +47,10 @@ out/
 ├── 光隙.png
 └── faces.json                    # id / name / size / sha256 / verify result
 ```
+
+### Web UI (online)
+
+Open **https://dian-sen.github.io/facex/** in a browser and drop a firmware in. Nothing to install.
 
 ### Web UI (offline, single file)
 
