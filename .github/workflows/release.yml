@@ -1,0 +1,46 @@
+name: release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      version:
+        description: '版本号（如 v1.0.0）'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 回归测试
+        run: |
+          python3 test_facex.py
+          node test/test-core.mjs
+
+      - name: 打包产物
+        run: |
+          VER="${{ github.event.inputs.version || github.ref_name }}"
+          python3 release.py "$VER"
+          ls -la dist/
+
+      - name: 发布 Release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: facex ${{ github.event.inputs.version || github.ref_name }}
+          body_path: RELEASE_NOTES.md
+          files: |
+            dist/*
+          draft: false
+          generate_release_notes: true
