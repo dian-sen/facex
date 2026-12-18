@@ -1,0 +1,5 @@
+# facex 只用 Python 标准库，无需第三方依赖。
+# 如需从源码构建发布包：
+#   python3 build.py
+# 运行测试：
+#   python3 test_facex.py

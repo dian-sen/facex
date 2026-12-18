@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+_testgen.py
+
+# 构建产物：跟源码走会一直变，只作为 release 资产上传
+/dist/
+out/
+*.zip
+*.bare
+
+# 导出的表盘与预览（体积大，不入库）
+*.bin
+!facex-web.html
+
+.DS_Store
+node_modules/
