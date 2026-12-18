@@ -29,8 +29,8 @@ jobs:
           mkdir -p site
           cp facex-web.html site/index.html
           cp README.md site/README.md || true
-          cat > site/.nojekyll <<'EOF'
-          EOF
+          cp docs/qr-online.png site/qr-online.png || true
+          touch site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

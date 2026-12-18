@@ -2,7 +2,7 @@
 
 > Extract factory watch faces out of Xiaomi wearable firmware as **install-ready `.bin` files**, byte for byte.
 
-[中文](README.md) · **[:globe_with_meridians: Live demo](https://dian-sen.github.io/facex/)** · [Format notes](docs/format.md) · [FAQ](docs/faq.md) · [Changelog](CHANGELOG.md)
+[中文](README.md) · **[:globe_with_meridians: Live demo](https://dian-sen.github.io/facex/) · short link [is.gd/JqknZl](https://is.gd/JqknZl)** · [Format notes](docs/format.md) · [FAQ](docs/faq.md) · [Changelog](CHANGELOG.md)
 
 ![python](https://img.shields.io/badge/python-3.8%2B-3776ab) ![deps](https://img.shields.io/badge/dependencies-none-success) ![license](https://img.shields.io/badge/license-MIT-blue)
 
@@ -50,7 +50,16 @@ out/
 
 ### Web UI (online)
 
-Open **https://dian-sen.github.io/facex/** in a browser and drop a firmware in. Nothing to install.
+| | |
+|---|---|
+| Full URL | **https://dian-sen.github.io/facex/** |
+| Short link | **https://is.gd/JqknZl** |
+
+[![Scan to open the live demo](docs/qr-online.svg)](https://dian-sen.github.io/facex/)
+
+Scan with a phone to open it directly (`docs/qr-online.png` is the bitmap version).
+
+Open the URL above in a browser and drop a firmware in. Nothing to install.
 
 ### Web UI (offline, single file)
 

@@ -2,7 +2,7 @@
 
 > 从小米穿戴固件包里，把出厂表盘**原样导出成可直接安装的 `.bin`**。
 
-[English](README_EN.md) · **[:globe_with_meridians: 在线版](https://dian-sen.github.io/facex/)** · [格式笔记](docs/format.md) · [常见问题](docs/faq.md) · [更新日志](CHANGELOG.md)
+[English](README_EN.md) · **[:globe_with_meridians: 在线版](https://dian-sen.github.io/facex/) · 短链 [is.gd/JqknZl](https://is.gd/JqknZl)** · [格式笔记](docs/format.md) · [常见问题](docs/faq.md) · [更新日志](CHANGELOG.md)
 
 ![python](https://img.shields.io/badge/python-3.8%2B-3776ab) ![deps](https://img.shields.io/badge/dependencies-none-success) ![license](https://img.shields.io/badge/license-MIT-blue)
 
@@ -53,7 +53,16 @@ out/
 
 ### 网页版（在线）
 
-直接用浏览器打开 **https://dian-sen.github.io/facex/**，拖入固件即可，不用装任何东西。
+| | |
+|---|---|
+| 完整地址 | **https://dian-sen.github.io/facex/** |
+| 短链 | **https://is.gd/JqknZl** |
+
+[![扫码打开在线版](docs/qr-online.svg)](https://dian-sen.github.io/facex/)
+
+手机扫码直接打开（`docs/qr-online.png` 是同内容的位图版）：
+
+直接用浏览器打开上面地址，拖入固件即可，不用装任何东西。
 
 ### 网页版（离线单文件）
 
