@@ -30,7 +30,7 @@ which is exactly what installers expect.
 ## Quick start
 
 ```bash
-git clone https://github.com/{{GH_USER}}/facex.git
+git clone https://github.com/YOUR_NAME/facex.git
 cd facex
 
 python3 facex.py list   firmware.bin              # list every face inside

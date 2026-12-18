@@ -19,6 +19,10 @@ curl -sS -X POST -H "Authorization: Bearer $GH_TOKEN" \
 
 echo "仓库: https://github.com/$OWNER/$REPO"
 
+# README 里的克隆地址换成真实仓库（只改本地，会一起提交）
+sed -i "s|github.com/YOUR_NAME/facex|github.com/$OWNER/$REPO|g" README.md README_EN.md 2>/dev/null || true
+git add -A && git -c commit.gpgsign=false commit -q -m "docs: 填入真实仓库地址" 2>/dev/null || true
+
 # 2. 推送代码
 git remote remove origin 2>/dev/null || true
 git remote add origin "https://x-access-token:$GH_TOKEN@github.com/$OWNER/$REPO.git"
