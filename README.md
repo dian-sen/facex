@@ -28,7 +28,7 @@ facex 只做一件事：**把 `/watchface/<id>/resource.bin` 原样抠出来给�
 ## 快速开始
 
 ```bash
-git clone https://github.com/YOUR_NAME/facex.git
+git clone https://github.com/dian-sen/facex.git
 cd facex
 
 # 列出固件里所有表盘
